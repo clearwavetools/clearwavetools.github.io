@@ -90,7 +90,7 @@
 <main>
   <div class="wrap card">
     <div class="summary">
-      <strong>In short:</strong> Clearwave Files does all of its file work on your phone: your files, file names and photo details are never uploaded. The app is free and shows ads from Google AdMob, and uses Adjust to measure installs. These partners receive your device&rsquo;s advertising ID and basic device information (Section 4). Users in the EEA, UK and Switzerland are asked for consent first.
+      <strong>In short:</strong> Clearwave Files does all of its file work on your phone: your files, file names and photo details are never uploaded. The app is free and shows ads from Google AdMob, and uses Adjust to measure installs. These partners receive your device&rsquo;s advertising ID and basic device information (Section 4). The app also sends a random app ID, basic device information and in-app usage events to our own service, to deliver optional push notifications, decide how often ads appear and check for updates (Section 5). Users in the EEA, UK and Switzerland are asked for consent first.
     </div>
 
     <h2>1. Who we are</h2>
@@ -125,6 +125,9 @@
       <li><strong>Shortcuts in notifications (optional):</strong> a silent notification that shows how full your storage is, how much
         the last scan found to clear, and shortcuts to Clear-out, Heavy files, Lighter photos and Sort by date. It is created on your
         device from local information only. You can turn it off in Settings &rarr; Shortcuts in notifications.</li>
+      <li><strong>Push notifications (optional):</strong> occasional tips and reminders sent from our service through Google&rsquo;s
+        Firebase Cloud Messaging. You can turn them off in Settings &rarr; Push notifications or in your device settings.</li>
+      <li><strong>Update notices:</strong> the app may tell you when a newer version is available on Google Play.</li>
     </ul>
 
     <h2>3. Permissions we request</h2>
@@ -132,11 +135,11 @@
       <table>
         <tr><th>Permission</th><th>Why we need it</th></tr>
         <tr><td>Folder access you grant (Android folder picker)</td><td>To list, clean, rename, move and edit files only inside the folders you choose. The app does not request access to all files or to your photo library.</td></tr>
-        <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show the optional clear-out nudges and the silent shortcuts notification. You can deny it or turn either off in Settings; everything else keeps working.</td></tr>
+        <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show the optional clear-out nudges, the silent shortcuts notification and push notifications. You can deny it or turn any of them off in Settings; everything else keeps working.</td></tr>
         <tr><td>Background work (added by Android&rsquo;s WorkManager library)</td><td>To check storage once in a while for the optional nudges. No data leaves the device.</td></tr>
         <tr>
           <td>Internet and network state</td>
-          <td>To load advertisements and to report install measurement to Adjust. Your files are never uploaded.</td>
+          <td>To load advertisements, to report install measurement to Adjust, and to talk to our own service (push notifications, ad frequency settings, update notices; see Section 5). Your files are never uploaded.</td>
         </tr>
         <tr>
           <td>Advertising ID</td>
@@ -186,6 +189,14 @@
       <a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">Adjust&rsquo;s privacy policy</a>.
     </p>
 
+    <h3>Push delivery (Firebase Cloud Messaging)</h3>
+    <p>
+      To deliver push notifications, the app uses Google&rsquo;s Firebase Cloud Messaging, which gives the app a
+      push token for your device. Google processes this token and the messages it delivers under the
+      <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy and security terms</a>.
+      If you turn push notifications off in the app, we stop using the token and remove it from our service.
+    </p>
+
     <h3>Your advertising choices</h3>
     <ul>
       <li>You can reset or delete your advertising ID, or opt out of personalized ads, in Android
@@ -196,7 +207,25 @@
     <h2>5. Information we collect ourselves</h2>
     <p>
       We do not require an account and do not collect your name, email address, phone number, contacts or photos
-      through the app, and we do not run our own analytics or tracking servers. Apart from the partners in Section 4, the app sends nothing about you or your files anywhere.
+      through the app. Your files, file names and photo details never leave your device.
+    </p>
+    <p>
+      The app talks to our own service (hosted by our service provider) for push notifications, ad frequency settings,
+      update notices and remote settings. For this it sends:
+    </p>
+    <ul>
+      <li>A random ID created by the app when it is first opened (it is not your advertising ID and is not linked to your name or accounts)</li>
+      <li>Your Firebase push token, time zone and app language, if push notifications are on</li>
+      <li>App version, Android version, device model and language</li>
+      <li>The install campaign reported by Adjust (for example, which ad network or campaign led to the install)</li>
+      <li>In-app usage events, such as when the app is opened, when a clean-up finishes and how much space it freed,
+        and ad events (ad requests, load results, impressions, clicks, closes, rewards and ad revenue figures)</li>
+    </ul>
+    <p>
+      We use this to send the push notifications you have not turned off, to decide how often ads appear, to show
+      update notices and to understand how the app is used so we can improve it. We do not sell it, and it does not
+      include the content of your files. Our service also sees your IP address when the app connects to it; we do not
+      use it to identify you.
     </p>
     <p>
       If you contact us by email (for example via “Feedback” in the app), we will receive your email address and
@@ -217,8 +246,9 @@
     <p>
       Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
       your personal data, to object to processing, to data portability, and to lodge a complaint with your local data
-      protection authority. Because we do not hold personal data about you on our own systems, most requests about ad
-      data should be directed to the relevant advertising partner; we are happy to help you with that.
+      protection authority. The only data we hold about you is the random app ID and the information linked to it
+      described in Section 5; contact us and we will delete it. Requests about ad data should be directed to the
+      relevant advertising partner; we are happy to help you with that.
     </p>
 
     <h2>7. Users in the United States</h2>
@@ -238,8 +268,10 @@
 
     <h2>9. Data retention and security</h2>
     <p>
-      Since the content you work with in the app never leaves your device, we do not retain it. Information collected by
-      advertising partners is retained according to their policies. We take reasonable measures to protect the
+      Since the content you work with in the app never leaves your device, we do not retain it. The app ID, push token
+      and usage events described in Section 5 are kept only as long as needed for the purposes above; push tokens are
+      removed when you turn push notifications off. Information collected by advertising partners is retained
+      according to their policies. We take reasonable measures to protect the
       limited information we handle, such as feedback emails, but no method of transmission or storage is
       completely secure.
     </p>
