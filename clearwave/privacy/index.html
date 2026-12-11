@@ -78,7 +78,7 @@
       Clearwave Files
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: December 3, 2026 · Last updated: December 4, 2026</div>
+    <div class="meta">Effective date: December 3, 2026 · Last updated: December 12, 2026</div>
   </div>
 </header>
 
@@ -97,9 +97,16 @@
 
     <h2>2. What the app does on your device</h2>
     <p>
-      Clearwave Files is a file tool. Everything below happens on your device, inside the folders you choose to share
-      with the app through the Android system folder picker. You can remove that access at any time in
-      Settings &rarr; Folder access or in your device settings.
+      Clearwave Files scans and organizes files in your phone&rsquo;s shared storage. For example, the same document can
+      appear in both Download and Documents. To find both copies, the app needs to read files across folders, including
+      documents and archives that Android&rsquo;s media library does not cover. Selecting a single folder would leave out
+      matching files elsewhere. The scan runs on your device. You choose which copies to remove and confirm deletion.
+    </p>
+    <p>
+      On Android 11 and later, the app explains the requested access before directing you to Android&rsquo;s
+      <strong>Allow access to manage all files</strong> setting. On Android 8 through 10, it requests the system storage
+      permissions. You can decline and use features that do not need files, such as the network speed test.
+      You can grant or revoke access in Android settings at any time. Revoking access stops future shared-storage scans.
     </p>
     <ul>
       <li><strong>Clear-out:</strong> finds leftover installer files (APKs), temporary files, thumbnail caches, empty folders,
@@ -117,9 +124,12 @@
       <li><strong>Phone details:</strong> shows storage, memory, battery and processor information read from the system.</li>
       <li><strong>Clear-out nudges (optional):</strong> an occasional local notification when storage is running low or leftover
         files have built up. You can turn it off in Settings.</li>
-      <li><strong>Shortcuts in notifications (optional):</strong> a silent notification that shows how full your storage is, how much
-        the last scan found to clear, and shortcuts to Clear-out, Heavy files, Lighter photos and Sort by date. It is created on your
-        device from local information only. You can turn it off in Settings &rarr; Shortcuts in notifications.</li>
+      <li><strong>Network speed test.</strong> When you start a test, the app exchanges generated test data with
+        Cloudflare. Cloudflare receives your IP address and the test requests. Your files stay on your device.</li>
+      <li><strong>Shortcuts in notifications (optional).</strong> The notification shows storage information and
+        a shortcut to the speed test. While the screen is on and the background service is running, the app
+        calculates current network speed from the device's received and transmitted byte counts. These readings
+        stay on your device. You can turn this off in Settings &rarr; Shortcuts in notifications.</li>
       <li><strong>Push notifications (optional):</strong> occasional tips and reminders sent from our service through Google&rsquo;s
         Firebase Cloud Messaging. You can turn them off in Settings &rarr; Push notifications or in your device settings.</li>
       <li><strong>Update notices:</strong> the app may tell you when a newer version is available on Google Play.</li>
@@ -129,12 +139,12 @@
     <div class="table-wrap">
       <table>
         <tr><th>Permission</th><th>Why we need it</th></tr>
-        <tr><td>Folder access you grant (Android folder picker)</td><td>To list, clean, rename, move and edit files only inside the folders you choose. The app does not request access to all files or to your photo library.</td></tr>
+        <tr><td>All files access (<code>MANAGE_EXTERNAL_STORAGE</code>, Android 11 and later) or read/write storage permission (Android 8–10)</td><td>To scan shared storage for duplicate and large files, and to browse, copy, move, rename or delete the files you choose. File contents and names are processed on your device and are not sent to our service or advertising partners.</td></tr>
         <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show the optional clear-out nudges, the silent shortcuts notification and push notifications. You can deny it or turn any of them off in Settings; everything else keeps working.</td></tr>
         <tr><td>Background work (added by Android&rsquo;s WorkManager library)</td><td>To check storage once in a while for the optional nudges. No data leaves the device.</td></tr>
         <tr>
           <td>Internet and network state</td>
-          <td>To load advertisements, to report install measurement to Adjust, and to talk to our own service (push notifications, ad frequency settings, update notices; see Section 5). Your files are never uploaded.</td>
+          <td>To run network speed tests you start, to load advertisements, to report install measurement to Adjust, and to talk to our own service (push notifications, ad frequency settings, update notices; see Section 5). Your files are never uploaded.</td>
         </tr>
         <tr>
           <td>Advertising ID</td>
@@ -231,7 +241,7 @@
       purpose.
     </p>
     <p>
-      The app keeps a few small settings on your device only: the folders you granted, whether nudges are on, the time of your last clear-out, the amount of clearable space found by your last scan, whether the shortcuts notification is on, and the undo records for your last bulk rename and last sort by date (file paths and previous names). Uninstalling the app deletes all of them.
+      The app keeps a few small settings on your device only: whether nudges are on, the time of your last clear-out, the amount of clearable space found by your last scan, whether the shortcuts notification is on, and the undo records for your last bulk rename and last sort by date (file paths and previous names). Uninstalling the app deletes all of them.
     </p>
 
     <h2>6. Users in the EEA, UK and Switzerland</h2>
