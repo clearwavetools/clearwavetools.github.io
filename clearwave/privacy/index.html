@@ -78,7 +78,7 @@
       Clearwave Files
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: December 3, 2026 · Last updated: December 12, 2026</div>
+    <div class="meta">Effective date: December 3, 2026 · Last updated: December 18, 2026</div>
   </div>
 </header>
 
@@ -123,13 +123,27 @@
         original locations of your last sort are kept on your device so you can undo it.</li>
       <li><strong>Phone details:</strong> shows storage, memory, battery and processor information read from the system.</li>
       <li><strong>Clear-out nudges (optional):</strong> an occasional local notification when storage is running low or leftover
-        files have built up. You can turn it off in Settings.</li>
+        files have built up. When you turn up media volume, the app can also offer a shortcut to your audio files.
+        It checks the volume level on your device without recording sound. You can turn off background reminders in Settings.</li>
       <li><strong>Network speed test.</strong> When you start a test, the app exchanges generated test data with
         Cloudflare. Cloudflare receives your IP address and the test requests. Your files stay on your device.</li>
       <li><strong>Shortcuts in notifications (optional).</strong> The notification shows storage information and
         a shortcut to the speed test. While the screen is on and the background service is running, the app
         calculates current network speed from the device's received and transmitted byte counts. These readings
         stay on your device. You can turn this off in Settings &rarr; Shortcuts in notifications.</li>
+      <li><strong>App cache sizes (optional).</strong> If you enable usage access from the scan results,
+        Clearwave reads the cache sizes of other apps visible in your launcher. The report stays in memory
+        on this device. This feature does not read app usage history or upload app names or cache sizes.
+        On supported devices you can select external app cache in One-click Clean. Android asks for your
+        confirmation before clearing external caches across all apps. To manage an individual app’s private
+        cache, open its storage settings.</li>
+      <li><strong>Notification Cleaner (optional).</strong> If you choose this feature and grant notification access,
+        Clearwave reads new notifications from other apps in the background and automatically removes eligible ones
+        from the notification bar. It keeps the most recent 200 entries (title, message, source app and time)
+        in private storage on this device, excluded from backup. Clearwave does not send these entries to our
+        servers, analytics or advertising partners. In Notification Cleaner, you can open the source app, delete
+        entries individually or clear the list. Use the gear to pause or revoke access in Android settings.
+        Stopping collection leaves saved entries available until you delete them or uninstall the app.</li>
       <li><strong>Push notifications (optional):</strong> occasional tips and reminders sent from our service through Google&rsquo;s
         Firebase Cloud Messaging. You can turn them off in Settings &rarr; Push notifications or in your device settings.</li>
       <li><strong>Update notices:</strong> the app may tell you when a newer version is available on Google Play.</li>
@@ -141,6 +155,8 @@
         <tr><th>Permission</th><th>Why we need it</th></tr>
         <tr><td>All files access (<code>MANAGE_EXTERNAL_STORAGE</code>, Android 11 and later) or read/write storage permission (Android 8–10)</td><td>To scan shared storage for duplicate and large files, and to browse, copy, move, rename or delete the files you choose. File contents and names are processed on your device and are not sent to our service or advertising partners.</td></tr>
         <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show the optional clear-out nudges, the silent shortcuts notification and push notifications. You can deny it or turn any of them off in Settings; everything else keeps working.</td></tr>
+        <tr><td>Usage access</td><td>For the optional app cache report. You can turn this off in Android settings and continue using file cleanup.</td></tr>
+        <tr><td>Notification access</td><td>For the optional Notification Cleaner described above. This separate system setting lets Clearwave read and dismiss notifications from other apps.</td></tr>
         <tr><td>Background work (added by Android&rsquo;s WorkManager library)</td><td>To check storage once in a while for the optional nudges. No data leaves the device.</td></tr>
         <tr>
           <td>Internet and network state</td>
@@ -197,6 +213,13 @@
       <a href="https://www.adjust.com/terms/privacy-policy/" rel="noopener">Adjust&rsquo;s privacy policy</a>.
     </p>
 
+    <h3>Usage measurement (Google Analytics for Firebase)</h3>
+    <p>
+      We use Google Analytics for Firebase to measure how people use features, interact with notifications and
+      view ads. The app sets a random ID for this installation as the Analytics User ID. We use the same ID with
+      Adjust and our own service to link these events to the installation and its campaign.
+    </p>
+
     <h3>Push delivery (Firebase Cloud Messaging)</h3>
     <p>
       To deliver push notifications, the app uses Google&rsquo;s Firebase Cloud Messaging, which gives the app a
@@ -225,9 +248,19 @@
       <li>A random ID created by the app when it is first opened (it is not your advertising ID and is not linked to your name or accounts)</li>
       <li>Your Firebase push token, time zone and app language, if push notifications are on</li>
       <li>App version, Android version, device model and language</li>
+      <li>When the ad SDK starts, we record the device brand, model, Android API level and ranges for total
+        memory and internal data storage. We link these details to ad events using the app's random ID and
+        an ad request ID to compare ad loading, impressions, clicks and revenue across device groups.
+        These ranges do not tell us how much space you have used or what files you keep.</li>
       <li>The install campaign reported by Adjust (for example, which ad network or campaign led to the install)</li>
+      <li>Notification events include the reminder type, such as a media volume increase, delivery status
+        and the screen opened after a tap. The volume level stays on your device.</li>
       <li>In-app usage events, such as when the app is opened, when a clean-up finishes and how much space it freed,
         and ad events (ad requests, load results, impressions, clicks, closes, rewards and ad revenue figures)</li>
+      <li>To investigate ad loading problems, we record Firebase Test Lab and AdMob test device indicators,
+        WebView version, consent status, ad errors and response times. We also record the connection type,
+        whether the app's network uses a VPN or an HTTP proxy, and the status and mode of Private DNS.
+        These checks do not report DNS or proxy addresses or a list of installed apps.</li>
     </ul>
     <p>
       We use this to send the push notifications you have not turned off, to decide how often ads appear, to show
