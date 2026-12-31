@@ -82,7 +82,7 @@
       Clearwave Files
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: December 3, 2026 · Last updated: December 31, 2026</div>
+    <div class="meta">Effective <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-31">December 31, 2026</time></div>
   </div>
 </header>
 
@@ -90,13 +90,16 @@
   <div class="wrap card">
     <div class="summary">
       <strong>At a glance</strong>
-      <p>Clearwave scans your files on your phone. We do not upload your files, file names or photo metadata.
+      <p>Clearwave scans your files on your phone. We do not upload file contents, file names, paths or photo metadata.
         If you enable Notification Cleaner, the messages it saves stay on your phone.</p>
-      <p>We collect usage statistics, including scan totals and ad loading results. We use a random installation
-        ID to link activity to an installation. Advertising and measurement partners also receive device and
-        event data.</p>
-      <a href="#controls">Permissions and controls</a> · <a href="#partners">Partners</a> ·
-      <a href="#collection">What we collect</a> · <a href="#retention">Retention and deletion</a>
+      <p>We use a random installation ID to measure app use, scan totals and ad performance.
+        Advertising and measurement partners may receive device identifiers and event data.
+        When we load ads in advance, bidders may receive a request even if you never see an ad.</p>
+      <nav aria-label="Privacy policy shortcuts">
+        <a href="#controls">Permissions and controls</a> · <a href="#partners">Ad partners</a> ·
+        <a href="#choices">Ad choices</a> · <a href="#collection">What we collect</a> ·
+        <a href="#retention">Retention and deletion</a> · <a href="#contact">Contact us</a>
+      </nav>
     </div>
 
     <h2>1. Who we are</h2>
@@ -134,14 +137,25 @@
       <li><strong>Sort by date:</strong> moves photos and videos into year and month folders based on their capture date. The
         original locations of your last sort are kept on your device so you can undo it.</li>
       <li><strong>Phone details:</strong> shows storage, memory, battery and processor information read from the system.</li>
-      <li><strong>Clear-out nudges (optional):</strong> an occasional local notification when storage is running low or leftover
-        files have built up. When you turn up media volume, the app can also offer a shortcut to your audio files.
-        It checks the volume level on your device without recording sound. You can turn off background reminders in Settings.</li>
+      <li><strong>APP Manager.</strong> Clearwave reads the names, icons, package names, installation dates and
+        installation file sizes of apps visible in your launcher. You can search or sort the list and open
+        Android settings for an app. The list stays on your phone. This tool does not need usage access.</li>
+      <li><strong>Speaker clean.</strong> This tool plays tones through your speaker. It does not record sound.</li>
+      <li><strong>Background reminders (optional).</strong> Clearwave can check storage, downloads, app installs
+        and removals, battery level, network changes and media volume on your device while the app is in the
+        background. It may offer a shortcut to Speaker clean or a way back to Clearwave after you open an ad.
+        You can turn these reminders off under Settings &rarr; Background reminders. With file access, Clearwave
+        can also detect changes to shared images on your device. Use the separate
+        <strong>Notify me when shared images change</strong> switch in Settings to control these alerts.
+        <a href="#collection">Section 5</a> explains which reminder events we receive.</li>
       <li><strong>Network speed test.</strong> When you start a test, the app exchanges generated test data with
-        Cloudflare. Cloudflare receives your IP address and the test requests. Your files stay on your device.</li>
-      <li><strong>Shortcuts in notifications (optional).</strong> The notification shows storage information and
-        a shortcut to the speed test. While the screen is on and the background service is running, the app
-        calculates current network speed from the device's received and transmitted byte counts. The speed readings stay on your device. A low-speed reminder can generate a reminder event (Section 5). You can turn this off in Settings &rarr; Shortcuts in notifications.</li>
+        Cloudflare. Cloudflare receives your IP address and the test requests. Your files stay on your device.
+        See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare’s privacy policy</a>.</li>
+      <li><strong>Quick clean in notifications (optional).</strong> This notification shows storage information
+        and shortcuts. While the screen is on and the background service is running, Clearwave calculates
+        network speed from the number of bytes your device sends and receives. The readings stay on your device.
+        We may receive a low-speed reminder event. You can turn off the shortcuts under
+        Settings &rarr; Quick clean in notifications.</li>
       <li><strong>App cache sizes (optional).</strong> If you enable usage access from the scan results,
         Clearwave reads the names and cache sizes of other apps visible in your launcher to show a report in memory.
         It does not read your app usage history. The app list and per-app sizes stay on your phone.
@@ -172,7 +186,7 @@
         <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show reminders, shortcuts and push messages. Blocking these alerts does not grant or revoke access to other apps’ notifications.</td></tr>
         <tr><td>Usage access</td><td>For the optional app cache report. You can turn this off in Android settings and continue using file cleanup.</td></tr>
         <tr><td>Notification access</td><td>For the optional Notification Cleaner described above. This separate system setting lets Clearwave read and dismiss notifications from other apps.</td></tr>
-        <tr><td>Background work and foreground service</td><td>To check reminder conditions and keep optional shortcuts available. The checks run locally. We collect information about our own reminders as described in Section 5.</td></tr>
+        <tr><td>Background work, alarms and foreground service</td><td>To check reminder conditions locally and keep optional shortcuts available. Clearwave can schedule reminders, wake the device briefly and resume background work after a restart. We collect events about our own reminders as described in Section 5.</td></tr>
         <tr>
           <td>Wi-Fi state</td>
           <td>The InMobi adapter includes permissions to read and change Wi-Fi state. Network information
@@ -183,53 +197,62 @@
           <td>To run speed tests you start, load and diagnose ads, measure installs and app use, deliver push messages, and retrieve settings and update notices.</td>
         </tr>
         <tr>
-          <td>Advertising ID</td>
-          <td>Used by our advertising and measurement partners to deliver and measure ads and to attribute app installs
-            (see Section 4).</td>
+          <td>Advertising ID and Android ad services</td>
+          <td>Where available, advertising and measurement partners may use the advertising ID, ad topics
+            and attribution services to select and measure ads and identify which campaign led to an install.
+            See <a href="#choices">your advertising choices</a>.</td>
         </tr>
       </table>
     </div>
     <p class="muted">The app does not request access to your contacts, camera, microphone, call logs, SMS or precise location.</p>
 
     <h2 id="partners">4. Advertising, analytics and delivery partners</h2>
-    <p>
-      Clearwave Files is free and supported by ads. We use <strong>TopOn</strong> to request bids for
-      full-screen ads. <strong>Liftoff Monetize (Vungle)</strong> and <strong>Pangle</strong> may bid when
-      you open or return to the app and between screens. <strong>InMobi</strong> may bid for ads between
-      screens. A bidder may receive information about an ad request even if its ad is never shown.
-    </p>
-    <p>
-      We also use <strong>Google AdMob</strong> for full-screen and other ads. <strong>AppLovin</strong>
-      and <strong>Unity Ads</strong> may bid for some ads through AdMob.
-      When an ad is requested or shown, Google and these partners may automatically collect information
-      such as:
-    </p>
+    <h3>How we request ads</h3>
+    <p>Ads help keep Clearwave Files free. In version 1.0.23, we may request ads in advance.
+      An advertising partner can receive a request even if it does not bid, another partner wins
+      or the ad never appears.</p>
+    <ul>
+      <li><strong>Full-screen ads through TopOn.</strong> When you open or return to the app, or move between
+        screens, TopOn may invite Google (through <strong>AdMob Partner Bidding</strong>),
+        <strong>Liftoff Monetize (Vungle)</strong> and <strong>Pangle</strong> to bid.
+        <strong>InMobi</strong> may also bid for ads between screens.</li>
+      <li><strong>Ads requested directly from Google AdMob.</strong> We use AdMob for banner, native and
+        rewarded ads. We may also request a full-screen ad directly from AdMob if we skip TopOn or
+        an ad fails to load in time. <strong>AppLovin</strong> and <strong>Unity Ads</strong> may bid
+        on eligible requests through AdMob’s own mediation service.</li>
+    </ul>
+    <h3>What ad partners may receive</h3>
+    <p>When the app requests or displays ads, the services involved may collect the following information
+      automatically, depending on your device and privacy choices.</p>
     <ul>
       <li>Identifiers such as the Google Advertising ID, when available, and the app set ID</li>
       <li>IP address and approximate location derived from it (country or city level)</li>
-      <li>Device and app information: device model, operating system version, language, time zone, network type,
-        app version</li>
-      <li>Ad impressions, clicks and performance diagnostics such as load times, crashes and hangs</li>
+      <li>Device model, operating system, screen size, language, time zone, network type, app package name,
+        app version and advertising software version</li>
+      <li>Consent and opt-out signals, ad format, placement in the app and request time</li>
+      <li>Ad views, clicks and performance diagnostics such as load times, crashes and hangs</li>
     </ul>
     <p>
       Partners use this information to deliver ads, limit how often you see the same ad, measure performance,
-      prevent fraud and, where permitted, show ads tailored to your interests. This collection is governed by each
-      partner’s own privacy policy, for example:
+      prevent fraud and, where permitted, show ads tailored to your interests. We do not use your files,
+      photo metadata or saved notification contents to target ads.
     </p>
+    <h3>Partner privacy policies and information</h3>
     <ul>
-      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
       <li><a href="https://support.google.com/admob/answer/9012903" rel="noopener">Ad technology providers that may serve ads through AdMob</a></li>
-      <li>AppLovin Privacy Policy: <a href="https://www.applovin.com/privacy/" rel="noopener">applovin.com/privacy</a></li>
+      <li><a href="https://legal.applovin.com/privacy/" rel="noopener">AppLovin Privacy Policy</a></li>
       <li><a href="https://help.toponad.net/docs/Privacy-Policy" rel="noopener">TopOn Privacy Policy</a></li>
       <li><a href="https://liftoff.ai/privacy-policy/" rel="noopener">Liftoff Privacy Policy</a></li>
       <li><a href="https://advertising.inmobi.com/privacy-policy" rel="noopener">InMobi Privacy Policy</a></li>
       <li><a href="https://www.pangleglobal.com/privacy" rel="noopener">Pangle Partner Data Privacy Policy</a></li>
-      <li>Unity Ads Privacy Policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Ads Privacy Policy</a></li>
     </ul>
     <p>
-      We receive reports and ad events, including the source and value of individual ad impressions.
-      We use these to measure ad performance and revenue.
+      We measure revenue from individual ad views. We may send Adjust and Google Analytics for Firebase
+      the ad platform, network, placement, ad unit, revenue amount and currency, linked to the installation
+      ID described in <a href="#collection">Section 5</a>.
     </p>
 
     <h3>Install measurement (Adjust)</h3>
@@ -260,9 +283,14 @@
       Blocking notifications in Android controls what appears on your screen. It does not itself cancel push registration.
     </p>
 
-    <h3>Your advertising choices</h3>
+    <h3 id="choices">Your advertising choices</h3>
     <ul>
-      <li>When available, open Settings → Privacy settings in Clearwave to review your advertising choices.</li>
+      <li>When available, open <strong>Settings &rarr; Privacy settings</strong> in Clearwave to review or
+        change your choices through Google’s consent form.</li>
+      <li>Where the GDPR applies, Clearwave skips TopOn unless you consent to TopOn and to storing or
+        accessing information on your device. We also exclude individual bidders for which you have
+        not given consent. We skip TopOn when we receive a supported US privacy opt-out signal.
+        AdMob may still serve ads subject to your choices.</li>
       <li>You can also reset or delete your advertising ID in Android settings where supported.
         You may still see ads if you decline personalization.</li>
     </ul>
@@ -341,7 +369,8 @@
       performance, troubleshoot issues and meet legal obligations. We keep support correspondence
       as needed to handle your request. Partners apply their own retention policies to data they control.</p>
     <p><strong>Requests.</strong> To request access to or deletion of data associated with an installation,
-      email us using Section 11. We may need information to locate the records and verify the request.
+      <a href="mailto:sk01023543151@gmail.com?subject=Clearwave%20Files%20privacy%20request">email our support team</a>
+      and tell us which action you would like us to take. We may need information to locate the records and verify the request.
       Please do not send passwords, personal files or notification contents. We handle requests in
       accordance with applicable law and explain any limits on deletion.</p>
     <p>Clearwave uses HTTPS to transmit data to our service. We use safeguards to protect the information
